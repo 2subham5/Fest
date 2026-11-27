@@ -52,7 +52,7 @@ export default function App() {
                     <EventHighlights />
                     <SpecialEvents />
                     <Cards />
-                    <RegisterPage />
+                    {/* <RegisterPage /> */}
                   </>
                 }
               />
@@ -78,7 +78,7 @@ export default function App() {
               <Route path="/basicPay" element={
                 <BasicRegistration />} />
               {/* <Route path="/metastasiss" element={<MetaStasiss />} /> */}
-              <Route
+              {/* <Route
                 path="/elitepass"
                 element={
                   <>
@@ -86,7 +86,7 @@ export default function App() {
                     <RegisterPage />
                   </>
                 }
-              />
+              /> */}
             </Routes>
           </main>
 

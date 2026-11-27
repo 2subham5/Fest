@@ -25,51 +25,51 @@ dotenv.config();
 const { Category } = require("./db/db");
 
 const data = [
-  {
-    "categoryName": "Sports",
-    "subcategories": [
-      { "name": "Volleyball (Boys)", "isPaid": true, "paymentAmount": 1600, "gender": "male", "unit": "per team", "team": true },
-      { "name": "Kabaddi (Girls)", "isPaid": true, "paymentAmount": 799, "gender": "female", "unit": "per team", "team": true },
-      { "name": "Volleyball (Girls)", "isPaid": true, "paymentAmount": 800, "gender": "female", "unit": "per team", "team": true },
-      { "name": "Cricket", "isPaid": true, "paymentAmount": 2000, "gender": "male", "unit": "per team", "team": true },
-      { "name": "Football (Boys)", "isPaid": true, "paymentAmount": 2000, "gender": "male", "unit": "per team", "team": true },
-      { "name": "Football (Girls)", "isPaid": true, "paymentAmount": 1500, "gender": "female", "unit": "per team", "team": true },
-      { "name": "Basketball (Boys)", "isPaid": true, "paymentAmount": 1200, "gender": "male", "unit": "per team", "team": true },
-      { "name": "Basketball (Girls)", "isPaid": true, "paymentAmount": 900, "gender": "female", "unit": "per team", "team": true },
-      { "name": "Sprint Race (100m)", "isPaid": true, "paymentAmount": 199, "gender": "both", "unit": "per person", "team": false },
-      { "name": "Sprint Race (200m)", "isPaid": true, "paymentAmount": 199, "gender": "both", "unit": "per person", "team": false },
-      { "name": "Sprint Race (400m)", "isPaid": true, "paymentAmount": 199, "gender": "both", "unit": "per person", "team": false },
-      { "name": "Relay Race", "isPaid": true, "paymentAmount": 400, "gender": "both", "unit": "per team", "team": true },
-      { "name": "Long Jump", "isPaid": true, "paymentAmount": 99, "gender": "both", "unit": "per person", "team": false },
-      { "name": "High Jump", "isPaid": true, "paymentAmount": 99, "gender": "both", "unit": "per person", "team": false },
-      { "name": "Shot Put", "isPaid": true, "paymentAmount": 99, "gender": "both", "unit": "per person", "team": false },
-      { "name": "Discus Throw", "isPaid": true, "paymentAmount": 99, "gender": "both", "unit": "per person", "team": false },
-      { "name": "Chess", "isPaid": true, "paymentAmount": 149, "gender": "both", "unit": "per person", "team": false },
-      { "name": "Table Tennis (Singles)", "isPaid": true, "paymentAmount": 99, "gender": "both", "unit": "per person", "team": false },
-      { "name": "Table Tennis (Doubles)", "isPaid": true, "paymentAmount": 149, "gender": "both", "unit": "per team", "team": true },
-      { "name": "Kho Kho", "isPaid": true, "paymentAmount": 799, "gender": "both", "unit": "per team", "team": true },
-      { "name": "Badminton (Singles)", "isPaid": true, "paymentAmount": 199, "gender": "both", "unit": "per person", "team": false },
-      { "name": "Badminton (Doubles)", "isPaid": true, "paymentAmount": 399, "gender": "both", "unit": "per team", "team": true },
-      { "name": "Throw Ball", "isPaid": true, "paymentAmount": 799, "gender": "both", "unit": "per team", "team": true },
-      { "name": "Kabaddi", "isPaid": true, "paymentAmount": 1800, "gender": "male", "unit": "per team", "team": true },
-      { "name": "Carrom (Singles)", "isPaid": true, "paymentAmount": 99, "gender": "both", "unit": "per person", "team": false },
-      { "name": "Carrom (Doubles)", "isPaid": true, "paymentAmount": 199, "gender": "both", "unit": "per team", "team": true },
-      { "name": "Lawn Tennis (Singles)", "isPaid": true, "paymentAmount": 499, "gender": "both", "unit": "per person", "team": false },
-      { "name": "Lawn Tennis (Doubles)", "isPaid": true, "paymentAmount": 499, "gender": "both", "unit": "per team", "team": true },
-      { "name": "Arm Wrestling", "isPaid": true, "paymentAmount": 99, "gender": "both", "unit": "per person", "team": false },
-      { "name": "Medrox", "isPaid": true, "paymentAmount": 299, "gender": "both", "unit": "per person", "team": false }
-    ]
-  },
+  // {
+  //   "categoryName": "Sports",
+  //   "subcategories": [
+  //     { "name": "Volleyball (Boys)", "isPaid": true, "paymentAmount": 1600, "gender": "male", "unit": "per team", "team": true },
+  //     { "name": "Kabaddi (Girls)", "isPaid": true, "paymentAmount": 799, "gender": "female", "unit": "per team", "team": true },
+  //     { "name": "Volleyball (Girls)", "isPaid": true, "paymentAmount": 800, "gender": "female", "unit": "per team", "team": true },
+  //     { "name": "Cricket", "isPaid": true, "paymentAmount": 2000, "gender": "male", "unit": "per team", "team": true },
+  //     { "name": "Football (Boys)", "isPaid": true, "paymentAmount": 2000, "gender": "male", "unit": "per team", "team": true },
+  //     { "name": "Football (Girls)", "isPaid": true, "paymentAmount": 1500, "gender": "female", "unit": "per team", "team": true },
+  //     { "name": "Basketball (Boys)", "isPaid": true, "paymentAmount": 1200, "gender": "male", "unit": "per team", "team": true },
+  //     { "name": "Basketball (Girls)", "isPaid": true, "paymentAmount": 900, "gender": "female", "unit": "per team", "team": true },
+  //     { "name": "Sprint Race (100m)", "isPaid": true, "paymentAmount": 199, "gender": "both", "unit": "per person", "team": false },
+  //     { "name": "Sprint Race (200m)", "isPaid": true, "paymentAmount": 199, "gender": "both", "unit": "per person", "team": false },
+  //     { "name": "Sprint Race (400m)", "isPaid": true, "paymentAmount": 199, "gender": "both", "unit": "per person", "team": false },
+  //     { "name": "Relay Race", "isPaid": true, "paymentAmount": 400, "gender": "both", "unit": "per team", "team": true },
+  //     { "name": "Long Jump", "isPaid": true, "paymentAmount": 99, "gender": "both", "unit": "per person", "team": false },
+  //     { "name": "High Jump", "isPaid": true, "paymentAmount": 99, "gender": "both", "unit": "per person", "team": false },
+  //     { "name": "Shot Put", "isPaid": true, "paymentAmount": 99, "gender": "both", "unit": "per person", "team": false },
+  //     { "name": "Discus Throw", "isPaid": true, "paymentAmount": 99, "gender": "both", "unit": "per person", "team": false },
+  //     { "name": "Chess", "isPaid": true, "paymentAmount": 149, "gender": "both", "unit": "per person", "team": false },
+  //     { "name": "Table Tennis (Singles)", "isPaid": true, "paymentAmount": 99, "gender": "both", "unit": "per person", "team": false },
+  //     { "name": "Table Tennis (Doubles)", "isPaid": true, "paymentAmount": 149, "gender": "both", "unit": "per team", "team": true },
+  //     { "name": "Kho Kho", "isPaid": true, "paymentAmount": 799, "gender": "both", "unit": "per team", "team": true },
+  //     { "name": "Badminton (Singles)", "isPaid": true, "paymentAmount": 199, "gender": "both", "unit": "per person", "team": false },
+  //     { "name": "Badminton (Doubles)", "isPaid": true, "paymentAmount": 399, "gender": "both", "unit": "per team", "team": true },
+  //     { "name": "Throw Ball", "isPaid": true, "paymentAmount": 799, "gender": "both", "unit": "per team", "team": true },
+  //     { "name": "Kabaddi", "isPaid": true, "paymentAmount": 1800, "gender": "male", "unit": "per team", "team": true },
+  //     { "name": "Carrom (Singles)", "isPaid": true, "paymentAmount": 99, "gender": "both", "unit": "per person", "team": false },
+  //     { "name": "Carrom (Doubles)", "isPaid": true, "paymentAmount": 199, "gender": "both", "unit": "per team", "team": true },
+  //     { "name": "Lawn Tennis (Singles)", "isPaid": true, "paymentAmount": 499, "gender": "both", "unit": "per person", "team": false },
+  //     { "name": "Lawn Tennis (Doubles)", "isPaid": true, "paymentAmount": 499, "gender": "both", "unit": "per team", "team": true },
+  //     { "name": "Arm Wrestling", "isPaid": true, "paymentAmount": 99, "gender": "both", "unit": "per person", "team": false },
+  //     { "name": "Medrox", "isPaid": true, "paymentAmount": 299, "gender": "both", "unit": "per person", "team": false }
+  //   ]
+  // },
   {
     "categoryName": "InformalEvent",
     "subcategories": [
-      {
-        "name": "Beg Borrow Steal",
-        "isPaid": true,
-        "paymentAmount": 200,
-        "unit": "per team",
-        "team": true
-      },
+      // {
+      //   "name": "Beg Borrow Steal",
+      //   "isPaid": true,
+      //   "paymentAmount": 200,
+      //   "unit": "per team",
+      //   "team": true
+      // },
       {
         "name": "Match The Cans",
         "isPaid": true,
@@ -105,13 +105,13 @@ const data = [
         "unit": "per person",
         "team": false
       },
-      {
-        "name": "Pictionary",
-        "isPaid": true,
-        "paymentAmount": 200,
-        "unit": "per team",
-        "team": true
-      },
+      // {
+      //   "name": "Pictionary",
+      //   "isPaid": true,
+      //   "paymentAmount": 200,
+      //   "unit": "per team",
+      //   "team": true
+      // },
       // {
       //   "name": "Treasure Hunt",
       //   "isPaid": true,
@@ -126,13 +126,13 @@ const data = [
         "unit": "per person",
         "team": false
       },
-      {
-        "name": "Among Us",
-        "isPaid": true,
-        "paymentAmount": 100,
-        "unit": "per person",
-        "team": false
-      },
+      // {
+      //   "name": "Among Us",
+      //   "isPaid": true,
+      //   "paymentAmount": 100,
+      //   "unit": "per person",
+      //   "team": false
+      // },
       {
         "name": "Bottle Flip",
         "isPaid": true,
@@ -314,20 +314,20 @@ const data = [
     ]
   }
   ,
-  {
-    categoryName: "Esports",
-    subcategories: [
-      { name: "BGMI", isPaid: true, paymentAmount: 200, unit: "per team", team: true },
-      { name: "BGMI TDM", isPaid: true, paymentAmount: 100, unit: "per team", team: true },
-      { name: "CODM", isPaid: true, paymentAmount: 200, unit: "per team", team: true },
-      { name: "E-Football", isPaid: true, paymentAmount: 50, unit: "per person", team: false },
-      { name: "EAFC 26 / FIFA", isPaid: true, paymentAmount: 50, unit: "per person", team: false },
-      { name: "Clash Royale", isPaid: true, paymentAmount: 50, unit: "per person", team: false },
-      { name: "WorldGuessr", isPaid: true, paymentAmount: 50, unit: "per person", team: false },
-      { name: "Free Fire — Clash Squad", isPaid: true, paymentAmount: 50, unit: "per team", team: true },
-      { name: "Free Fire — Classic", isPaid: true, paymentAmount: 200, unit: "per team", team: true }
-    ]
-  },
+  // {
+  //   categoryName: "Esports",
+  //   subcategories: [
+  //     { name: "BGMI", isPaid: true, paymentAmount: 200, unit: "per team", team: true },
+  //     { name: "BGMI TDM", isPaid: true, paymentAmount: 100, unit: "per team", team: true },
+  //     { name: "CODM", isPaid: true, paymentAmount: 200, unit: "per team", team: true },
+  //     { name: "E-Football", isPaid: true, paymentAmount: 50, unit: "per person", team: false },
+  //     { name: "EAFC 26 / FIFA", isPaid: true, paymentAmount: 50, unit: "per person", team: false },
+  //     { name: "Clash Royale", isPaid: true, paymentAmount: 50, unit: "per person", team: false },
+  //     { name: "WorldGuessr", isPaid: true, paymentAmount: 50, unit: "per person", team: false },
+  //     { name: "Free Fire — Clash Squad", isPaid: true, paymentAmount: 50, unit: "per team", team: true },
+  //     { name: "Free Fire — Classic", isPaid: true, paymentAmount: 200, unit: "per team", team: true }
+  //   ]
+  // },
 
   {
     "categoryName": "Cultural",
